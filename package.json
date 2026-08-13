@@ -1,0 +1,22 @@
+{
+  "name": "bypass-delta-keysystem",
+  "version": "2.0.0",
+  "description": "Bypass Key System API",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": ["bypass", "key", "system"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.14.2",
+    "pino": "^8.17.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
